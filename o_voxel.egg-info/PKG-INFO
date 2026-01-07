@@ -1,0 +1,6 @@
+Metadata-Version: 2.1
+Name: o-voxel
+Version: 0.0.2
+Summary: All about voxel.
+Author-email: Jianfeng Xiang <belljig@outlook.com>
+Requires-Python: >=3.8
