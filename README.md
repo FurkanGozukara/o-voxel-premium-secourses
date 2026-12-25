@@ -1,3 +1,58 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# O-Voxel for TRELLIS 2: First SECourses Build, January 2026
+
+**An extended copy of the O-Voxel library from Microsoft TRELLIS.2, with chunked mesh extraction for large models and a choice of simplify and remesh methods.**
+
+<a href="https://www.patreon.com/posts/147686623"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="TRELLIS 2 App: Image to 3D Mesh &amp; Texture With UniRig Auto Rigging"></a>
+<a href="https://furkangozukara.com/apps/trellis-2-app-image-to-3d-mesh-texture-with-unirig-auto-rigging/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[TRELLIS 2 App: Image to 3D Mesh & Texture With UniRig Auto Rigging](https://www.patreon.com/posts/147686623)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2)
+
+O-Voxel is the 3D format behind [Microsoft TRELLIS.2](https://github.com/microsoft/TRELLIS.2). It stores surface and material values in sparse voxels and converts them to a normal mesh and back. The CUDA and C++ code in this repository does that work.
+
+This is the January 2026 copy that SECourses kept while building its TRELLIS 2 app. Meshes are extracted in chunks to lower the memory peak, `to_glb` can simplify with CuMesh or MeshLib, remesh with dual contouring or Faithful Contouring, and drop faces that no camera sees. The newer source, with mesh repair added, is in [o-voxel](https://github.com/FurkanGozukara/o-voxel).
+
+## 📖 Guides on furkangozukara.com
+
+- [TRELLIS 2 App: Image to 3D Mesh & Texture With UniRig Auto Rigging](https://furkangozukara.com/apps/trellis-2-app-image-to-3d-mesh-texture-with-unirig-auto-rigging/): Microsoft TRELLIS 2 premium app generates top quality 3D models with mesh and texture from images, with libraries precompiled for RTX 1000 to 5000 series GPUs.
+- [Image to 3D Model with Local AI: Pixal3D vs TRELLIS.2 Tested](https://furkangozukara.com/guides/image-to-3d-model-ai-local/): Turn one photo into a 3D model on your own GPU: Pixal3D vs TRELLIS.2 in ComfyUI and our Hi3DGen app, tested with times, VRAM, print fixes and texturing.
+- [Image to 3D Generation Apps](https://furkangozukara.com/topics/image-to-3d/): Generate 3D meshes from images: TRELLIS, TRELLIS 2, Hi3DGen, Hunyuan3D, TripoSR, TripoSF and SAM 3D Objects, with installers and tutorials.
+- [How to Fix CUDA and C++ Build Errors for Python AI Apps on Windows](https://furkangozukara.com/guides/fix-cuda-cpp-build-errors-python-ai-windows/): Fix CUDA and C++ build errors in Python AI apps on Windows: set up Visual Studio, MSVC, CUDA 13.1 and 12.9.1, cuDNN, Python and PATH order the right way.
+
+## 🧩 Related SECourses apps and posts
+
+- **[TRELLIS Image to 3D: 1-Click Installers With Multi-Image Input](https://www.patreon.com/posts/117470976)**: TRELLIS V10 turns one image or 2 to 4 views of an object into a textured GLB mesh, a Gaussian splat PLY and an MP4 turntable preview, with low VRAM presets. ([guide](https://furkangozukara.com/apps/trellis-image-to-3d-1-click-installers-with-multi-image-input/))
+- **[Hi3DGen Image to 3D Mesh Generator App: 1-Click Windows & Cloud](https://www.patreon.com/posts/130766890)**: Hi3DGen turns a single image into a detailed, UV-unwrapped 3D mesh on your own PC; on an RTX 5090 our dwarf example became a 344,622-face mesh in 1 minute. ([guide](https://furkangozukara.com/apps/hi3dgen-image-to-3d-mesh-generator-app-1-click-windows-cloud/))
+
+## ❓ Questions and answers
+
+**Do I need to compile O-Voxel to use TRELLIS 2?**
+
+Not with our app. The [TRELLIS 2 installer on Patreon](https://www.patreon.com/posts/147686623) brings O-Voxel ready compiled for Windows and Linux.
+
+**Which SECourses O-Voxel repository is the newer one?**
+
+The repository named `o-voxel`, from April 2026. This one is the earlier state and stays online for reference.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # O-Voxel: A Native 3D Representation
 
 **O-Voxel** is a sparse, voxel-based native 3D representation designed for high-quality 3D generation and reconstruction. Unlike traditional methods that rely on fields (e.g., Occupancy fields, SDFs), O-Voxel utilizes a **Flexible Dual Grid** formulation to robustly represent surfaces with arbitrary topology (including non-manifold and open surfaces) and **volumetric surface properties** such as Physically-Based Rendering (PBR) material attributes.
